@@ -1,48 +1,127 @@
-# Arqam Waheed 👋
+<div align="center">
 
-Developer from Islamabad, Pakistan 🇵🇰. I started out working through The Odin Project, and these days
-I mostly build small AI-powered apps... usually under hackathon time pressure, usually on a free-tier
-stack, and usually with GitHub Copilot in the loop.
+# Arqam Waheed
 
-I like taking a sharp idea and getting it to a working, demoable state quickly. Lately that's meant
-multi-agent systems, browser extensions, and a few deliberately strange tools. Right now I'm turning
-one of my hackathon projects, Schedio, into a real product.
+**AI engineer. I ship small, complete products under a hackathon clock — then keep the ones that deserve it.**
 
-### Things I've built
+Multi-agent systems, browser extensions, and a mobile app that refuses to invent its own advice.<br>
+Islamabad, Pakistan 🇵🇰 · CS/DS at NUST · building [**WhyRep**](https://whyrep.com) full time.
 
-- ⚖️ **[Council](https://github.com/ArqamWaheed/council)** — instead of trusting one model, it convenes three. They each take a position, then a judge returns a single verdict with a confidence score and the reasons they disagreed. Python, built on the Hermes Agent runtime. *(Hermes Agent Challenge)*
+<br>
 
-- 🐾 **[Terra Triage](https://github.com/ArqamWaheed/terra-triage)** — snap a photo of an injured wild animal and a multi-agent system identifies the species, triages the injury, and dispatches a referral to the rehabber most likely to accept, in under a minute. Next.js, Groq vision, Auth0, Supabase. *(DEV Earth Day 2026)*
+[![Hermes Agent Challenge — Winner](https://img.shields.io/badge/Hermes%20Agent%20Challenge-Winner-FFB000?style=for-the-badge&labelColor=1B1F24)](https://dev.to/arqamwd/i-made-my-ai-models-argue-then-let-hermes-be-the-judge-5e6c)
+[![DEV Earth Day — Best Use of Backboard](https://img.shields.io/badge/DEV%20Earth%20Day-Best%20Use%20of%20Backboard-4C8EDA?style=for-the-badge&labelColor=1B1F24)](https://dev.to/arqamwd/terra-triage-i-built-a-3-agent-wildlife-dispatcher-that-learns-from-every-referral-efk)
+[![Copilot CLI Challenge — Runner-Up](https://img.shields.io/badge/Copilot%20CLI%20Challenge-Runner--Up-9A8CF0?style=for-the-badge&labelColor=1B1F24)](https://dev.to/arqamwd/schedio-highlight-to-calendar-in-5-seconds-18pi)
 
-- 📅 **[Schedio](https://github.com/ArqamWaheed/schedio)** — highlight text on any page and turn it into a Google Calendar event in a few seconds. A Chrome extension built with Plasmo, React, and Gemini. *(GitHub Challenge)*
+<br>
 
-- 🛡️ **[MergeGuardian 9000](https://github.com/ArqamWaheed/april-fools-hackathon)** — an "enterprise" AI code reviewer with a 0% approval rate that blocks every merge for increasingly absurd reasons. Next.js and Gemini. *(DEV April Fools 2026)*
+[![Website](https://img.shields.io/badge/whyrep.com-0B1220?style=flat-square&logo=googlechrome&logoColor=white)](https://whyrep.com)
+[![DEV](https://img.shields.io/badge/DEV-@arqamwd-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/arqamwd)
+[![X](https://img.shields.io/badge/X-@ArqamWd-0A0A0A?style=flat-square&logo=x&logoColor=white)](https://x.com/ArqamWd)
 
-I'm also working on [Graducate](https://github.com/ArqamWaheed/gradly), a Pakistan-first admissions and tutoring platform.
+</div>
 
-### Tools I reach for
+---
 
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/-Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
-![Tailwind](https://img.shields.io/badge/-Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
-![Supabase](https://img.shields.io/badge/-Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
-![Postgres](https://img.shields.io/badge/-Postgres-4169E1?style=flat-square&logo=postgresql&logoColor=white)
-![Plasmo](https://img.shields.io/badge/-Plasmo-ED7C2F?style=flat-square&logo=plasmo&logoColor=white)
-![Gemini](https://img.shields.io/badge/-Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![Groq](https://img.shields.io/badge/-Groq-F55036?style=flat-square&logo=groq&logoColor=white)
+## 🏆 The hackathon record
 
-Done Java and C++ in uni asw but wouldn't really say I learnt anything there lol
+Seven months, eight submissions, three placements. Every one of these shipped as a working demo, not a slide deck.
 
-### Currently
+| Challenge | What I entered | Result |
+|---|---|:--|
+| **Hermes Agent Challenge** | [Council](https://github.com/ArqamWaheed/council) — three models argue, a judge rules | 🥇 **Winner** |
+| **DEV Earth Day 2026** | [Terra Triage](https://github.com/ArqamWaheed/terra-triage) — 3-agent wildlife dispatcher | 🏅 **Best Use of Backboard** |
+| **GitHub Copilot CLI Challenge** | [Schedio](https://github.com/ArqamWaheed/schedio) — highlight → calendar in 5s | 🥈 **Runner-Up** |
+| **Copilot Finish-Up-A-Thon** | [Schedio, finished](https://dev.to/arqamwd/i-finally-finished-schedio-turning-a-5-day-hackathon-mvp-into-a-live-product-3n8k) — MVP → live product | ✅ Completed |
+| **Summer Bug Smash** | 4 posts — every bug from [WhyRep](https://whyrep.com), all mine | ✅ Completed |
+| **Weekend: Generosity** | [Consent](https://github.com/ArqamWaheed/consent) — publish impact, not people | ✅ Submitted |
+| **Weekend: Dog Days** | [Proof of Walk](https://github.com/ArqamWaheed/proofofwalk) — walks attested on Solana | ✅ Submitted |
+| **DEV April Fools 2026** | [MergeGuardian 9000](https://github.com/ArqamWaheed/april-fools-hackathon) — 0% approval rate | ✅ Completed |
 
-Getting Schedio ready for an actual launch: Chrome Web Store, OAuth verification, a proper landing
-page, and looking for the next thing to build.
+---
 
-### Elsewhere
+## 🚧 What I'm building now
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arqam-waheed-4a227b373/)
-[![Instagram](https://img.shields.io/badge/Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white)](https://www.instagram.com/arqamwd/)
+### [**WhyRep**](https://whyrep.com) · *the analyzer, not another logger*
+
+An iOS and Android training app built around a real-time analyzer. Logging workouts is a solved problem, so WhyRep does the part that isn't: it tells you what's going wrong, and it shows its work.
+
+Every coaching verdict traces back to a founder-approved methodology document. **The AI isn't the source of truth. The methodology is.** If the model can't cite the rule, it doesn't get to give the advice.
+
+<sub>Kotlin Multiplatform · Jetpack Compose · SwiftUI · Room/SQLite, local-first · Cloudflare Workers · Clerk · RevenueCat</sub>
+
+---
+
+## 🧪 Featured builds
+
+### ⚖️ [Council](https://github.com/ArqamWaheed/council) — *Hermes Agent Challenge Winner*
+Don't trust one model. Convene a jury. Three models from three different families each take a position, then a judge returns one verdict, a confidence score, and exactly why they disagreed. A contested 2-1 split is more useful than a confident single answer — so the dissent is the product, not a footnote.
+<br><sub>`Python` · `Hermes` · `OpenRouter` · `Ollama` — [live demo](https://council-alpha.vercel.app) · [writeup](https://dev.to/arqamwd/i-made-my-ai-models-argue-then-let-hermes-be-the-judge-5e6c)</sub>
+
+### 🐾 [Terra Triage](https://github.com/ArqamWaheed/terra-triage) — *Best Use of Backboard*
+Snap a photo of an injured wild animal and three agents identify the species, triage the injury, and page the rehabber most likely to say yes — in under 60 seconds. Most dispatch apps pick the closest rehabber. This one picks the one who will actually accept, because it remembers who said no last time.
+<br><sub>`Next.js` · `Groq vision` · `Auth0` · `Backboard` — [live demo](https://terra-triage.vercel.app) · [writeup](https://dev.to/arqamwd/terra-triage-i-built-a-3-agent-wildlife-dispatcher-that-learns-from-every-referral-efk)</sub>
+
+### 📅 [Schedio](https://github.com/ArqamWaheed/schedio) — *Copilot CLI Challenge Runner-Up*
+Highlight text on any page, get a Google Calendar event in under five seconds. Started as a five-day hackathon MVP. I then spent months turning it into something with a landing page, a real backend, and no API key sitting in the client — which turned out to be the harder half.
+<br><sub>`Plasmo` · `React` · `TypeScript` · `Gemini` — [the MVP→product writeup](https://dev.to/arqamwd/i-finally-finished-schedio-turning-a-5-day-hackathon-mvp-into-a-live-product-3n8k)</sub>
+
+### 🐕 [Proof of Walk](https://github.com/ArqamWaheed/proofofwalk)
+Your dog walker says they went. This makes the walk say so too. The route is recorded on-device, hashed in the browser, and only the hash is committed to Solana. The GPS trace never leaves the phone — which is enough to prove the walk happened without handing anyone a map of where you live.
+<br><sub>`TypeScript` · `Solana` · `SPL Memo` — [try it, no wallet needed](https://proof-of-walk-jade.vercel.app)</sub>
+
+### 🔒 [Consent](https://github.com/ArqamWaheed/consent)
+Publish your impact without publishing your people. A small charity's proof of impact is made of other people's private lives, so it never gets published. Consent turns a messy casework file into a publishable brief and a de-identified dataset. The app holds no `SELECT` on the private table — the boundary is a database grant, not a promise.
+<br><sub>`Python` · `Snowflake` · `Cortex AISQL` — [writeup](https://dev.to/arqamwd/the-charity-had-the-proof-it-just-couldnt-show-anyone-hdk)</sub>
+
+### 🛡️ [MergeGuardian 9000](https://github.com/ArqamWaheed/april-fools-hackathon)
+An enterprise-grade AI code reviewer with a 0.00% approval rate. Five reviewer personas block your merge for increasingly absurd reasons, and a three-round appeal system escalates from bureaucratic to existential before denying you anyway. It was a joke. It also shipped with a Dockerfile.
+<br><sub>`Next.js` · `Gemini` — [live demo](https://april-fools-hackathon.vercel.app)</sub>
+
+---
+
+## ✍️ I write about the parts that went wrong
+
+Twelve posts on [**DEV**](https://dev.to/arqamwd), mostly about bugs I caused myself.
+
+- [**I installed a crash reporter and it crashed my app 100% of the time**](https://dev.to/arqamwd/i-installed-a-crash-reporter-and-it-crashed-my-app-100-of-the-time-3of0)
+- [**I wrote the privacy rule, enforced it, commented it, and shipped the leak anyway**](https://dev.to/arqamwd/i-wrote-the-privacy-rule-enforced-it-commented-it-and-shipped-the-leak-anyway-500g)
+- [**My performance optimization silently disabled the feature the app exists for**](https://dev.to/arqamwd/my-performance-optimization-silently-disabled-the-feature-the-app-exists-for-2e1k)
+- [**Eleven tables, zero indices, and the observability I added afterwards found three more bugs**](https://dev.to/arqamwd/eleven-tables-zero-indices-and-the-observability-i-added-afterwards-found-three-more-bugs-3kgg)
+- [**Logging workouts is solved. I'm building what comes after.**](https://dev.to/arqamwd/logging-workouts-is-solved-im-building-what-comes-after-36cc)
+
+---
+
+## 🧰 What I reach for
+
+**Building**<br>
+![Kotlin](https://img.shields.io/badge/Kotlin-7F52FF?style=flat-square&logo=kotlin&logoColor=white)
+![Swift](https://img.shields.io/badge/SwiftUI-F05138?style=flat-square&logo=swift&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![React](https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![Tailwind](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
+
+**AI**<br>
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
+![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=anthropic&logoColor=white)
+![Groq](https://img.shields.io/badge/Groq-F55036?style=flat-square&logo=groq&logoColor=white)
+![OpenRouter](https://img.shields.io/badge/OpenRouter-6467F2?style=flat-square&logo=openrouter&logoColor=white)
+![Ollama](https://img.shields.io/badge/Ollama-000000?style=flat-square&logo=ollama&logoColor=white)
+
+**Infra**<br>
+![Cloudflare](https://img.shields.io/badge/Cloudflare%20Workers-F38020?style=flat-square&logo=cloudflare&logoColor=white)
+![Supabase](https://img.shields.io/badge/Supabase-3FCF8E?style=flat-square&logo=supabase&logoColor=white)
+![Postgres](https://img.shields.io/badge/Postgres-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![SQLite](https://img.shields.io/badge/Room%20%2F%20SQLite-003B57?style=flat-square&logo=sqlite&logoColor=white)
+![Snowflake](https://img.shields.io/badge/Snowflake-29B5E8?style=flat-square&logo=snowflake&logoColor=white)
+![Vercel](https://img.shields.io/badge/Vercel-000000?style=flat-square&logo=vercel&logoColor=white)
+![Sentry](https://img.shields.io/badge/Sentry-362D59?style=flat-square&logo=sentry&logoColor=white)
+
+---
+
+<div align="center">
+<sub>Currently: shipping WhyRep, and looking for the next challenge worth losing a weekend to.</sub>
+</div>
