@@ -5,17 +5,20 @@
 **AI engineer. I ship small, complete products under a hackathon clock, then keep the ones that deserve it.**
 
 Multi-agent systems, browser extensions, and a mobile app that refuses to invent its own advice.<br>
-Islamabad, Pakistan 🇵🇰 · CS/DS at NUST · building [**WhyRep**](https://whyrep.com) full time.
+Islamabad, Pakistan 🇵🇰 · Data Science at NUST · building [**WhyRep**](https://whyrep.com) alongside my degree.
 
 <br>
 
 [![Hermes Agent Challenge: Winner](https://img.shields.io/badge/Hermes%20Agent%20Challenge-Winner-FFB000?style=for-the-badge&labelColor=1B1F24)](https://dev.to/arqamwd/i-made-my-ai-models-argue-then-let-hermes-be-the-judge-5e6c)
 [![DEV Earth Day: Best Use of Backboard](https://img.shields.io/badge/DEV%20Earth%20Day-Best%20Use%20of%20Backboard-4C8EDA?style=for-the-badge&labelColor=1B1F24)](https://dev.to/arqamwd/terra-triage-i-built-a-3-agent-wildlife-dispatcher-that-learns-from-every-referral-efk)
+[![Hacktoberfest Weekend: Best Use of Sentry](https://img.shields.io/badge/Hacktoberfest%20Weekend-Best%20Use%20of%20Sentry-362D59?style=for-the-badge&labelColor=1B1F24)](https://dev.to/arqamwd/if-its-not-in-front-of-me-its-gone-i-fine-tuned-a-4b-model-for-my-friend-with-adhd-o4)
 [![Copilot CLI Challenge: Runner-Up](https://img.shields.io/badge/Copilot%20CLI%20Challenge-Runner--Up-9A8CF0?style=for-the-badge&labelColor=1B1F24)](https://dev.to/arqamwd/schedio-highlight-to-calendar-in-5-seconds-18pi)
 
 <br>
 
+[![Google Play](https://img.shields.io/badge/WhyRep-Google%20Play-414141?style=flat-square&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/details?id=com.whyrep.app)
 [![Website](https://img.shields.io/badge/whyrep.com-0B1220?style=flat-square&logo=googlechrome&logoColor=white)](https://whyrep.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Arqam%20Waheed-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/arqam-waheed-4a227b373/)
 [![DEV](https://img.shields.io/badge/DEV-@arqamwd-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)](https://dev.to/arqamwd)
 [![X](https://img.shields.io/badge/X-@ArqamWd-0A0A0A?style=flat-square&logo=x&logoColor=white)](https://x.com/ArqamWd)
 
@@ -25,10 +28,11 @@ Islamabad, Pakistan 🇵🇰 · CS/DS at NUST · building [**WhyRep**](https://w
 
 ## 🏆 The hackathon record
 
-Seven months, eight submissions, three placements. Every one of these shipped as a working demo, not a slide deck.
+Eight months, nine submissions, four placements. Every one of these shipped as a working demo, not a slide deck.
 
 | Challenge | What I entered | Result |
 |---|---|:--|
+| **Hacktoberfest Weekend: Build for a Friend** | [Actually](https://github.com/ArqamWaheed/actually): fine-tuned 4B model for a friend with ADHD | 🏅 **Best Use of Sentry Agent Tracing** |
 | **Hermes Agent Challenge** | [Council](https://github.com/ArqamWaheed/council): three models argue, a judge rules | 🥇 **Winner** |
 | **DEV Earth Day 2026** | [Terra Triage](https://github.com/ArqamWaheed/terra-triage): 3-agent wildlife dispatcher | 🏅 **Best Use of Backboard** |
 | **GitHub Copilot CLI Challenge** | [Schedio](https://github.com/ArqamWaheed/schedio): highlight → calendar in 5s | 🥈 **Runner-Up** |
@@ -44,7 +48,7 @@ Seven months, eight submissions, three placements. Every one of these shipped as
 
 ### [**WhyRep**](https://whyrep.com) · *the analyzer, not another logger*
 
-An iOS and Android training app built around a real-time analyzer. Logging workouts is a solved problem, so WhyRep does the part that isn't: it tells you what's going wrong, and it shows its work.
+An iOS and Android training app built around a real-time analyzer. **Android is [live on Google Play](https://play.google.com/store/apps/details?id=com.whyrep.app)**; iOS is next. Logging workouts is a solved problem, so WhyRep does the part that isn't: it tells you what's going wrong, and it shows its work.
 
 Every coaching verdict traces back to a founder-approved methodology document. **The AI isn't the source of truth. The methodology is.** If the model can't cite the rule, it doesn't get to give the advice.
 
@@ -61,6 +65,10 @@ Don't trust one model. Convene a jury. Three models from three different familie
 ### 🐾 [Terra Triage](https://github.com/ArqamWaheed/terra-triage) · *Best Use of Backboard*
 Snap a photo of an injured wild animal and three agents identify the species, triage the injury, and page the rehabber most likely to say yes, in under 60 seconds. Most dispatch apps pick the closest rehabber. This one picks the one who will actually accept, because it remembers who said no last time.
 <br><sub>`Next.js` · `Groq vision` · `Auth0` · `Backboard` · [live demo](https://terra-triage.vercel.app) · [writeup](https://dev.to/arqamwd/terra-triage-i-built-a-3-agent-wildlife-dispatcher-that-learns-from-every-referral-efk)</sub>
+
+### 🧠 [Actually](https://github.com/ArqamWaheed/actually) · *Best Use of Sentry Agent Tracing*
+Built for one friend with ADHD, for whom anything out of sight is gone. A Qwen3.5-4B LoRA fine-tuned on Tinker turns a messy brain-dump into tasks that stay on screen until they're done, and TabPFN predicts how long each one will take *him*, from his own history. Sentry agent tracing showed the forecast was the slowest step; caching cut its p50 from 2.43 s to 0.27 s.
+<br><sub>`Python` · `Tinker` · `TabPFN` · `Sentry` · `FastAPI` · [writeup](https://dev.to/arqamwd/if-its-not-in-front-of-me-its-gone-i-fine-tuned-a-4b-model-for-my-friend-with-adhd-o4)</sub>
 
 ### 📅 [Schedio](https://github.com/ArqamWaheed/schedio) · *Copilot CLI Challenge Runner-Up*
 Highlight text on any page, get a Google Calendar event in under five seconds. Started as a five-day hackathon MVP. I then spent months turning it into something with a landing page, a real backend, and no API key sitting in the client. That turned out to be the harder half.
@@ -82,7 +90,7 @@ An enterprise-grade AI code reviewer with a 0.00% approval rate. Five reviewer p
 
 ## ✍️ I write about the parts that went wrong
 
-Twelve posts on [**DEV**](https://dev.to/arqamwd), mostly about bugs I caused myself.
+Fourteen posts on [**DEV**](https://dev.to/arqamwd), mostly about bugs I caused myself.
 
 - [**I installed a crash reporter and it crashed my app 100% of the time**](https://dev.to/arqamwd/i-installed-a-crash-reporter-and-it-crashed-my-app-100-of-the-time-3of0)
 - [**I wrote the privacy rule, enforced it, commented it, and shipped the leak anyway**](https://dev.to/arqamwd/i-wrote-the-privacy-rule-enforced-it-commented-it-and-shipped-the-leak-anyway-500g)
