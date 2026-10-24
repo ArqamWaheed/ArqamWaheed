@@ -28,7 +28,7 @@ Islamabad, Pakistan 🇵🇰 · Data Science at NUST · building [**WhyRep**](ht
 
 ## 🏆 The hackathon record
 
-Eight months, nine submissions, four placements. Every one of these shipped as a working demo, not a slide deck.
+Nine months, eleven submissions, four placements. Every one of these shipped as a working demo, not a slide deck.
 
 | Challenge | What I entered | Result |
 |---|---|:--|
@@ -36,6 +36,8 @@ Eight months, nine submissions, four placements. Every one of these shipped as a
 | **Hermes Agent Challenge** | [Council](https://github.com/ArqamWaheed/council): three models argue, a judge rules | 🥇 **Winner** |
 | **DEV Earth Day 2026** | [Terra Triage](https://github.com/ArqamWaheed/terra-triage): 3-agent wildlife dispatcher | 🏅 **Best Use of Backboard** |
 | **GitHub Copilot CLI Challenge** | [Schedio](https://github.com/ArqamWaheed/schedio): highlight → calendar in 5s | 🥈 **Runner-Up** |
+| **Hacktoberfest Week 2: Side Hustle** | [Munshi](https://github.com/ArqamWaheed/munshi): WhatsApp front desk for small hotels, fine-tuned 4B parser at 30/30 on a fresh set | ✅ Submitted |
+| **Hacktoberfest Week 1: Touch Grass** | [Quorum](https://github.com/ArqamWaheed/quorum): a Discord member that holds the clock until your friends are outside | ✅ Submitted |
 | **Copilot Finish-Up-A-Thon** | [Schedio, finished](https://dev.to/arqamwd/i-finally-finished-schedio-turning-a-5-day-hackathon-mvp-into-a-live-product-3n8k): MVP → live product | ✅ Completed |
 | **Summer Bug Smash** | 4 posts: every bug from [WhyRep](https://whyrep.com), all mine | ✅ Completed |
 | **Weekend: Generosity** | [Consent](https://github.com/ArqamWaheed/consent): publish impact, not people | ✅ Submitted |
@@ -70,6 +72,10 @@ Snap a photo of an injured wild animal and three agents identify the species, tr
 Built for one friend with ADHD, for whom anything out of sight is gone. A Qwen3.5-4B LoRA fine-tuned on Tinker turns a messy brain-dump into tasks that stay on screen until they're done, and TabPFN predicts how long each one will take *him*, from his own history. Sentry agent tracing showed the forecast was the slowest step; caching cut its p50 from 2.43 s to 0.27 s.
 <br><sub>`Python` · `Tinker` · `TabPFN` · `Sentry` · `FastAPI` · [writeup](https://dev.to/arqamwd/if-its-not-in-front-of-me-its-gone-i-fine-tuned-a-4b-model-for-my-friend-with-adhd-o4)</sub>
 
+### 🏨 [Munshi](https://github.com/ArqamWaheed/munshi)
+A WhatsApp front desk for small Pakistani hotels. A fine-tuned Qwen3.5-4B turns a guest's message into a booking, TabPFN scores the no-show risk, and a Temporal workflow holds the room until the deposit lands. Models read and write; plain code decides every date, count and price. The 4B parser got 30 of 30 fresh messages right, level with the much larger model that taught it.
+<br><sub>`Python` · `Tinker` · `TabPFN` · `Temporal` · `Gemma` · `Sentry` · [writeup](https://dev.to/arqamwd/my-fine-tuned-4b-lost-to-its-teacher-75-to-875-moving-the-arithmetic-into-code-made-it-30-for-33ka)</sub>
+
 ### 📅 [Schedio](https://github.com/ArqamWaheed/schedio) · *Copilot CLI Challenge Runner-Up*
 Highlight text on any page, get a Google Calendar event in under five seconds. Started as a five-day hackathon MVP. I then spent months turning it into something with a landing page, a real backend, and no API key sitting in the client. That turned out to be the harder half.
 <br><sub>`Plasmo` · `React` · `TypeScript` · `Gemini` · [the MVP→product writeup](https://dev.to/arqamwd/i-finally-finished-schedio-turning-a-5-day-hackathon-mvp-into-a-live-product-3n8k)</sub>
@@ -90,7 +96,7 @@ An enterprise-grade AI code reviewer with a 0.00% approval rate. Five reviewer p
 
 ## ✍️ I write about the parts that went wrong
 
-Fourteen posts on [**DEV**](https://dev.to/arqamwd), mostly about bugs I caused myself.
+Sixteen posts on [**DEV**](https://dev.to/arqamwd), mostly about bugs I caused myself.
 
 - [**I installed a crash reporter and it crashed my app 100% of the time**](https://dev.to/arqamwd/i-installed-a-crash-reporter-and-it-crashed-my-app-100-of-the-time-3of0)
 - [**I wrote the privacy rule, enforced it, commented it, and shipped the leak anyway**](https://dev.to/arqamwd/i-wrote-the-privacy-rule-enforced-it-commented-it-and-shipped-the-leak-anyway-500g)
