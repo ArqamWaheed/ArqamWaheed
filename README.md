@@ -4,8 +4,8 @@
 
 **AI engineer. I ship small, complete products under a hackathon clock, then keep the ones that deserve it.**
 
-Multi-agent systems, browser extensions, and a mobile app that refuses to invent its own advice.<br>
-Islamabad, Pakistan 🇵🇰 · Data Science at NUST · building [**WhyRep**](https://whyrep.com) alongside my degree.
+Multi-agent systems, browser extensions, agent tests, and a mobile app that refuses to invent its own advice.<br>
+Islamabad, Pakistan 🇵🇰 · Data Science at NUST · made [**WhyRep**](https://whyrep.com), live on Google Play.
 
 <br>
 
@@ -28,7 +28,7 @@ Islamabad, Pakistan 🇵🇰 · Data Science at NUST · building [**WhyRep**](ht
 
 ## 🏆 The hackathon record
 
-Nine months, eleven submissions, four placements. Every one of these shipped as a working demo, not a slide deck.
+Eleven months, fourteen submissions, four placements. Every one of these shipped as a working demo, not a slide deck.
 
 | Challenge | What I entered | Result |
 |---|---|:--|
@@ -36,6 +36,9 @@ Nine months, eleven submissions, four placements. Every one of these shipped as 
 | **Hermes Agent Challenge** | [Council](https://github.com/ArqamWaheed/council): three models argue, a judge rules | 🥇 **Winner** |
 | **DEV Earth Day 2026** | [Terra Triage](https://github.com/ArqamWaheed/terra-triage): 3-agent wildlife dispatcher | 🏅 **Best Use of Backboard** |
 | **GitHub Copilot CLI Challenge** | [Schedio](https://github.com/ArqamWaheed/schedio): highlight → calendar in 5s | 🥈 **Runner-Up** |
+| **Sentry Agent Tracing Challenge** | [Looked once](https://github.com/ArqamWaheed/looked-once): how often does an agent really look at the page it says it watched? | ⏳ Winners 7 Jan 2027 |
+| **Presage SmartSpectra Challenge, Round Two** | [Laugh or you're fired](https://github.com/ArqamWaheed/laugh-or-youre-fired): a webcam game where your boss tells terrible jokes | ⏳ Winners 14 Jan 2027 |
+| **Hacktoberfest Week 3: Slow and Steady** | [Slabwatch](https://github.com/ArqamWaheed/slabwatch): warns Pakistani homes before they cross the 200-unit electricity slab | ✅ Submitted |
 | **Hacktoberfest Week 2: Side Hustle** | [Munshi](https://github.com/ArqamWaheed/munshi): WhatsApp front desk for small hotels, fine-tuned 4B parser at 30/30 on a fresh set | ✅ Submitted |
 | **Hacktoberfest Week 1: Touch Grass** | [Quorum](https://github.com/ArqamWaheed/quorum): a Discord member that holds the clock until your friends are outside | ✅ Submitted |
 | **Copilot Finish-Up-A-Thon** | [Schedio, finished](https://dev.to/arqamwd/i-finally-finished-schedio-turning-a-5-day-hackathon-mvp-into-a-live-product-3n8k): MVP → live product | ✅ Completed |
@@ -46,11 +49,11 @@ Nine months, eleven submissions, four placements. Every one of these shipped as 
 
 ---
 
-## 🚧 What I'm building now
+## 📱 The app I shipped
 
 ### [**WhyRep**](https://whyrep.com) · *the analyzer, not another logger*
 
-An iOS and Android training app built around a real-time analyzer. **Android is [live on Google Play](https://play.google.com/store/apps/details?id=com.whyrep.app)**; iOS is next. Logging workouts is a solved problem, so WhyRep does the part that isn't: it tells you what's going wrong, and it shows its work.
+A training app built around a real-time analyzer. I built it from July to November 2026, and **the Android app is [live on Google Play](https://play.google.com/store/apps/details?id=com.whyrep.app)**. Logging workouts is a solved problem, so WhyRep does the part that isn't: it tells you what's going wrong, and it shows its work.
 
 Every coaching verdict traces back to a founder-approved methodology document. **The AI isn't the source of truth. The methodology is.** If the model can't cite the rule, it doesn't get to give the advice.
 
@@ -71,6 +74,14 @@ Snap a photo of an injured wild animal and three agents identify the species, tr
 ### 🧠 [Actually](https://github.com/ArqamWaheed/actually) · *Best Use of Sentry Agent Tracing*
 Built for one friend with ADHD, for whom anything out of sight is gone. A Qwen3.5-4B LoRA fine-tuned on Tinker turns a messy brain-dump into tasks that stay on screen until they're done, and TabPFN predicts how long each one will take *him*, from his own history. Sentry agent tracing showed the forecast was the slowest step; caching cut its p50 from 2.43 s to 0.27 s.
 <br><sub>`Python` · `Tinker` · `TabPFN` · `Sentry` · `FastAPI` · [writeup](https://dev.to/arqamwd/if-its-not-in-front-of-me-its-gone-i-fine-tuned-a-4b-model-for-my-friend-with-adhd-o4)</sub>
+
+### 🔎 [Looked once](https://github.com/ArqamWaheed/looked-once)
+Ask an AI agent to watch a page and it writes you a confident note. I took the page down while three small models "watched" and traced every run in Sentry. In 22 of 30 outages nobody was looking, and all 22 notes said all was well. Asking for more looks fixed the watching, but then the agent miscounted them. Moving the clock into code caught all 21 outages in the scored runs, for about a twelfth of the price of asking.
+<br><sub>`Node.js` · `Vercel AI SDK` · `Gemini` · `Sentry` · [guess how often it looked](https://arqamwaheed.github.io/looked-once/) · [writeup](https://dev.to/arqamwd/my-ai-agent-said-it-watched-the-page-for-ten-minutes-it-looked-twice-2j04)</sub>
+
+### 😐 [Laugh or you're fired](https://github.com/ArqamWaheed/laugh-or-youre-fired)
+Greg tells a layoff joke on a video call and you have to laugh. Then he says his wife left him, and you really shouldn't. Your webcam decides. I wanted it to catch fake laughs too, tested that on real ones, and switched it off because it wasn't accurate enough.
+<br><sub>`Node.js` · `Presage SmartSpectra` · [writeup](https://dev.to/arqamwd/laugh-at-your-bosss-terrible-joke-or-youre-fired-your-webcam-decides-2b79)</sub>
 
 ### 🏨 [Munshi](https://github.com/ArqamWaheed/munshi)
 A WhatsApp front desk for small Pakistani hotels. A fine-tuned Qwen3.5-4B turns a guest's message into a booking, TabPFN scores the no-show risk, and a Temporal workflow holds the room until the deposit lands. Models read and write; plain code decides every date, count and price. The 4B parser got 30 of 30 fresh messages right, level with the much larger model that taught it.
@@ -96,13 +107,13 @@ An enterprise-grade AI code reviewer with a 0.00% approval rate. Five reviewer p
 
 ## ✍️ I write about the parts that went wrong
 
-Sixteen posts on [**DEV**](https://dev.to/arqamwd), mostly about bugs I caused myself.
+Twenty posts on [**DEV**](https://dev.to/arqamwd), mostly about bugs I caused myself.
 
+- [**My AI agent said it watched the page for ten minutes. It looked twice.**](https://dev.to/arqamwd/my-ai-agent-said-it-watched-the-page-for-ten-minutes-it-looked-twice-2j04)
 - [**I installed a crash reporter and it crashed my app 100% of the time**](https://dev.to/arqamwd/i-installed-a-crash-reporter-and-it-crashed-my-app-100-of-the-time-3of0)
 - [**I wrote the privacy rule, enforced it, commented it, and shipped the leak anyway**](https://dev.to/arqamwd/i-wrote-the-privacy-rule-enforced-it-commented-it-and-shipped-the-leak-anyway-500g)
 - [**My performance optimization silently disabled the feature the app exists for**](https://dev.to/arqamwd/my-performance-optimization-silently-disabled-the-feature-the-app-exists-for-2e1k)
 - [**Eleven tables, zero indices, and the observability I added afterwards found three more bugs**](https://dev.to/arqamwd/eleven-tables-zero-indices-and-the-observability-i-added-afterwards-found-three-more-bugs-3kgg)
-- [**Logging workouts is solved. I'm building what comes after.**](https://dev.to/arqamwd/logging-workouts-is-solved-im-building-what-comes-after-36cc)
 
 ---
 
@@ -137,5 +148,5 @@ Sixteen posts on [**DEV**](https://dev.to/arqamwd), mostly about bugs I caused m
 ---
 
 <div align="center">
-<sub>Currently: shipping WhyRep, and looking for the next challenge worth losing a weekend to.</sub>
+<sub>Currently: looking for the next challenge worth losing a weekend to.</sub>
 </div>
